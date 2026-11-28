@@ -309,6 +309,14 @@
       "media": [],
       "chat": [
         {
+          "who": "Naveen",
+          "text": "Nanbargale"
+        },
+        {
+          "who": "Naveen",
+          "text": "SP Jain apply panniteengala"
+        },
+        {
           "who": "Rishi",
           "text": "SP jain form fill pana time edukum mapla"
         },
@@ -323,7 +331,11 @@
         {
           "who": "Shailesh",
           "text": "Ellame deja vu maari iruku😂😂"
-        }
+        },
+        {
+          "who": "Roshan",
+          "text": "Next year ku new folder create panra nelama varama irrukanum😅"
+        },
       ]
     },
     {
@@ -334,17 +346,65 @@
       "text": "Mock tests, DILR arguments and long video calls become the real classroom. One of them runs a full hour with four of us dialled in.",
       "moves": {},
       "tags": [],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+      "who": "Rithvik",
+      "text": "DILR soothadikudhu"
+        },
+        {
+          "who": "Rishiram",
+          "text": "DILR oru puriyaatha puthir"
+        },
+        {
+          "who": "Naveen Krishna",
+          "text": "Un VA score than enaku total Score ee poviyaa"
+        },
+        {
+          "who": "Shailesh Rep",
+          "text": "Dei VA la jumbled sentence la panna muditha"
+        },
+        {
+        "who": "Roshan",
+        "text": "para jumbles tita maari varuma?"
+        },
+        {
+          "who": "Shailesh Rep",
+          "text": "Endaw 3rd tym cat eluthura Intha kelvi kekura pathiya😂😂"
+        }
+      ]
     },
     {
       "id": "admit",
       "date": "2024-11-05",
       "chapter": "prep",
-      "title": "Admit card day",
-      "text": "CAT admit cards drop. Refreshing, panicking, and one group-wide request to please download everyone’s.",
+      "title": "Preparation days",
+      "text": "CAT admit cards drop. Refreshing, panicking, preparation chaos in the group.",
       "moves": {},
       "tags": [],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Rishiram",
+          "text": "Exam nalla eluthitu varura maari thonave mattikuthu da😅"
+        },
+        {
+          "who": "Shailesh Rep",
+          "text": "Becoz we r repeaters 😅"
+        },
+        {
+          "who": "Rithvik",
+          "text": "indha maari nerathula veerargal laam solra vaartha enna??"
+        },
+        {
+          "who": "Rishiram",
+          "text": "Nama veerargal lam illa white😷"
+        },
+        {
+          "who": "Naveen Krishna",
+          "text": "Hahaha!! General category please be ready to fight 😂"
+        }
+      ]
     },
     {
       "id": "catday",
@@ -362,20 +422,24 @@
       "media": [],
       "chat": [
         {
-          "who": "Rithvik",
-          "text": "RC was easy maari irundhuchu"
+          "who": "Naveen Krishna",
+          "text": "Good morning guys... all the best❤️"
         },
         {
-          "who": "Shailesh",
-          "text": "Enga varc moderate"
-        },
-        {
-          "who": "Rithvik",
-          "text": "Quants confident ah ponen"
+          "who": "Rishiram",
+          "text": "All the best guys"
         },
         {
           "who": "Rithvik",
-          "text": "Ana soothadi"
+          "text": "All the best guys❤️"
+        },
+        {
+          "who": "Roshan",
+          "text": "All the best"
+        },
+        {
+          "who": "Shailesh Rep",
+          "text": "All the best bois"
         }
       ]
     },
@@ -574,7 +638,7 @@
         {
           "type": "image",
           "src": "assets/photos/Ros&Nav.JPG",
-          "caption": "Naveen & Roshan, day one at Great Lakes"
+          "caption": "Naveen & Roshan at Great Lakes"
         }
       ]
     },
@@ -598,7 +662,7 @@
         {
           "type": "image",
           "src": "assets/photos/Rishi.JPG",
-          "caption": "Rishi, first day at IRMA"
+          "caption": "Rishi at IRMA"
         }
       ],
       "verify": "Approximate month, inferred from the chat."
@@ -622,7 +686,7 @@
         {
           "type": "image",
           "src": "assets/photos/Rithvik.JPG",
-          "caption": "Rithvik, first day at IIM Trichy"
+          "caption": "Rithvik at IIM Trichy"
         }
       ],
       "chat": [
@@ -655,7 +719,7 @@
         {
           "type": "image",
           "src": "assets/photos/Shailesh.JPG",
-          "caption": "Shailesh, first day at SIBM Pune"
+          "caption": "Shailesh at SIBM Pune"
         }
       ],
       "chat": [

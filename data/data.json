@@ -1,0 +1,725 @@
+{
+  "meta": {
+    "title": "MBA Panrom",
+    "tagline": "Five friends. One CAT dream. Every chapter since.",
+    "description": "A memory book of five SSN Mechanical friends: from CAT prep to B-school, internships and final placements.",
+    "since": "17 Sep 2024"
+  },
+  "members": [
+    {
+      "id": "naveen",
+      "name": "Naveen",
+      "color": "#0f766e",
+      "hometown": "chidambaram",
+      "mba": {
+        "school": "Great Lakes, Chennai",
+        "programme": "PGPM",
+        "years": "2025–26",
+        "specialisation": "Consulting & Data Analytics"
+      },
+      "internship": null,
+      "work": {
+        "org": "Deloitte",
+        "place": "hyderabad"
+      },
+      "initials": "Nv"
+    },
+    {
+      "id": "roshan",
+      "name": "Roshan",
+      "color": "#c2410c",
+      "hometown": "trichy",
+      "mba": {
+        "school": "Great Lakes, Chennai",
+        "programme": "PGPM",
+        "years": "2025–26",
+        "specialisation": "Consulting & Data Analytics"
+      },
+      "internship": null,
+      "work": {
+        "org": "Accenture",
+        "place": "bangalore"
+      },
+      "initials": "Ro"
+    },
+    {
+      "id": "shailesh",
+      "name": "Shailesh",
+      "color": "#9f1239",
+      "hometown": "chennai",
+      "mba": {
+        "school": "SIBM Pune",
+        "programme": "MBA",
+        "years": "2025–27",
+        "specialisation": "Operations"
+      },
+      "internship": {
+        "org": "Castrol",
+        "note": "Converted into the final placement"
+      },
+      "work": {
+        "org": "Castrol",
+        "place": "kolkata"
+      },
+      "initials": "Sh"
+    },
+    {
+      "id": "rithvik",
+      "name": "Rithvik",
+      "color": "#4338ca",
+      "hometown": "chennai",
+      "mba": {
+        "school": "IIM Tiruchirappalli",
+        "programme": "MBA",
+        "years": "2025–27",
+        "specialisation": "HR"
+      },
+      "internship": {
+        "org": "SEDEMAC",
+        "place": "pune"
+      },
+      "work": {
+        "org": "Tata AIG",
+        "place": "mumbai"
+      },
+      "initials": "Rv"
+    },
+    {
+      "id": "rishi",
+      "name": "Rishi",
+      "color": "#4d7c0f",
+      "hometown": "tirunelveli",
+      "mba": {
+        "school": "IRMA, Anand",
+        "programme": "MBA",
+        "years": "2025–27",
+        "specialisation": "General MBA"
+      },
+      "internship": {
+        "org": "National Cooperative Exports Limited"
+      },
+      "work": {
+        "org": "Amul",
+        "place": "tamilnadu"
+      },
+      "initials": "Rs"
+    }
+  ],
+  "places": {
+    "chidambaram": {
+      "name": "Chidambaram",
+      "lat": 11.4,
+      "lon": 79.69,
+      "dx": 10,
+      "dy": 4,
+      "anchor": "start"
+    },
+    "trichy": {
+      "name": "Tiruchirappalli",
+      "lat": 10.8,
+      "lon": 78.69,
+      "dx": -10,
+      "dy": 4,
+      "anchor": "end"
+    },
+    "chennai": {
+      "name": "Chennai",
+      "lat": 13.08,
+      "lon": 80.27,
+      "dx": 12,
+      "dy": -8,
+      "anchor": "start"
+    },
+    "tirunelveli": {
+      "name": "Tirunelveli",
+      "lat": 8.73,
+      "lon": 77.7,
+      "dx": 10,
+      "dy": 10,
+      "anchor": "start"
+    },
+    "pune": {
+      "name": "Pune",
+      "lat": 18.52,
+      "lon": 73.86,
+      "dx": 10,
+      "dy": 6,
+      "anchor": "start"
+    },
+    "anand": {
+      "name": "Anand",
+      "lat": 22.56,
+      "lon": 72.95,
+      "dx": 12,
+      "dy": 6,
+      "anchor": "start"
+    },
+    "bangalore": {
+      "name": "Bengaluru",
+      "lat": 12.97,
+      "lon": 77.59,
+      "dx": -12,
+      "dy": 4,
+      "anchor": "end"
+    },
+    "hyderabad": {
+      "name": "Hyderabad",
+      "lat": 17.39,
+      "lon": 78.49,
+      "dx": 12,
+      "dy": 4,
+      "anchor": "start"
+    },
+    "mumbai": {
+      "name": "Mumbai",
+      "lat": 19.08,
+      "lon": 72.88,
+      "dx": -12,
+      "dy": 4,
+      "anchor": "end"
+    },
+    "kolkata": {
+      "name": "Kolkata",
+      "lat": 22.57,
+      "lon": 88.36,
+      "dx": -12,
+      "dy": 4,
+      "anchor": "end"
+    },
+    "tamilnadu": {
+      "name": "Tamil Nadu",
+      "lat": 10.45,
+      "lon": 77.95,
+      "dx": -12,
+      "dy": 6,
+      "anchor": "end",
+      "approx": true
+    }
+  },
+  "chapters": [
+    {
+      "id": "roots",
+      "no": "01",
+      "title": "Where it began",
+      "period": "2017 – 2021",
+      "note": "Same college, same branch, same bench."
+    },
+    {
+      "id": "prep",
+      "no": "02",
+      "title": "The prep",
+      "period": "Sep – Nov 2024",
+      "note": "Mocks, DILR meltdowns and night calls."
+    },
+    {
+      "id": "cat",
+      "no": "03",
+      "title": "CAT & the wait",
+      "period": "Nov – Dec 2024",
+      "note": "One exam. Three slots. A cyclone."
+    },
+    {
+      "id": "converts",
+      "no": "04",
+      "title": "Calls & converts",
+      "period": "Feb – Apr 2025",
+      "note": "The group name changed. So did our addresses."
+    },
+    {
+      "id": "bschool",
+      "no": "05",
+      "title": "B-school begins",
+      "period": "May – Jun 2025",
+      "note": "Four campuses, four hostels."
+    },
+    {
+      "id": "summers",
+      "no": "06",
+      "title": "Summers & first offers",
+      "period": "Sep – Dec 2025",
+      "note": "SIPs, shortlists and the first good news."
+    },
+    {
+      "id": "placed",
+      "no": "07",
+      "title": "Placed",
+      "period": "2026",
+      "note": "New cities, new desks."
+    }
+  ],
+  "events": [
+    {
+      "id": "ssn",
+      "date": "2017-07-15",
+      "precision": "year",
+      "chapter": "roots",
+      "title": "Day one at SSN",
+      "text": "Mechanical Engineering, batch of 2017–2021, Chennai. Five friends who had no idea this friendship would outlast the degree.",
+      "moves": {
+        "naveen": "chennai",
+        "roshan": "chennai",
+        "shailesh": "chennai",
+        "rithvik": "chennai",
+        "rishi": "chennai"
+      },
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "degree",
+      "date": "2021-06-01",
+      "precision": "year",
+      "chapter": "roots",
+      "title": "Degree done, dream pending",
+      "text": "Graduation came and careers began, but the MBA idea kept simmering in the background.",
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "group",
+      "date": "2024-09-17",
+      "chapter": "prep",
+      "title": "The group is born",
+      "text": "Naveen creates “CAT clear panrom” and the very first question is about SP Jain applications. The prep season officially starts.",
+      "quote": {
+        "who": "Naveen",
+        "text": "Nanbargale… SP Jain apply panniteengala?"
+      },
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "calls",
+      "date": "2024-10-08",
+      "chapter": "prep",
+      "title": "Mock season and night calls",
+      "text": "Mock tests, DILR arguments and long video calls become the real classroom. One of them runs a full hour with four of us dialled in.",
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "admit",
+      "date": "2024-11-05",
+      "chapter": "prep",
+      "title": "Admit card day",
+      "text": "CAT admit cards drop. Refreshing, panicking, and one group-wide request to please download everyone’s.",
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "catday",
+      "date": "2024-11-24",
+      "chapter": "cat",
+      "title": "CAT 2024, D-Day",
+      "text": "The big day, in different slots and different centres. By evening the group was comparing questions and counting down to the results.",
+      "moves": {},
+      "tags": [
+        {
+          "who": "all",
+          "label": "CAT 2024"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "fengal",
+      "date": "2024-11-30",
+      "chapter": "cat",
+      "title": "Cyclone Fengal",
+      "text": "Chennai goes dark in the middle of the post-exam wait. Group updates arrive on whatever battery was left.",
+      "quote": {
+        "who": "Shailesh",
+        "text": "Iniki no power, no internet, no food."
+      },
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "results",
+      "date": "2024-12-19",
+      "chapter": "cat",
+      "title": "Results day",
+      "text": "CAT results are out. The scorecards stay private; the group chat was anything but.",
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "glim-roshan",
+      "date": "2025-02-10",
+      "chapter": "converts",
+      "title": "Roshan converts Great Lakes, Chennai",
+      "text": "The first Great Lakes Chennai admit of the group is in.",
+      "moves": {},
+      "tags": [
+        {
+          "who": "roshan",
+          "label": "Great Lakes, Chennai"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "sibm",
+      "date": "2025-02-28",
+      "chapter": "converts",
+      "title": "SIBM Pune for Shailesh, and a new group name",
+      "text": "Shailesh converts SIBM Pune, and renames the group from “CAT clear panrom” to “MBA panrom”.",
+      "quote": {
+        "who": "Shailesh",
+        "text": "SIBM Pune also converted 🔥😁"
+      },
+      "moves": {},
+      "tags": [
+        {
+          "who": "shailesh",
+          "label": "SIBM Pune"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "glim-naveen",
+      "date": "2025-03-06",
+      "chapter": "converts",
+      "title": "Naveen joins the GLIM Chennai gang",
+      "text": "Great Lakes Chennai, one-year PGPM, confirmed. Roshan and Naveen will be classmates after all.",
+      "quote": {
+        "who": "Naveen",
+        "text": "Chennai converted."
+      },
+      "moves": {},
+      "tags": [
+        {
+          "who": "naveen",
+          "label": "Great Lakes, Chennai"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "irma",
+      "date": "2025-03-28",
+      "chapter": "converts",
+      "title": "Rishi picks IRMA",
+      "text": "Rishi gets IRMA, Anand, the home of rural management, and makes it his choice.",
+      "quote": {
+        "who": "Rishi",
+        "text": "IRMA kidaichiruku."
+      },
+      "moves": {},
+      "tags": [
+        {
+          "who": "rishi",
+          "label": "IRMA, Anand"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "iimt",
+      "date": "2025-04-01",
+      "precision": "season",
+      "label": [
+        "Spring",
+        "2025"
+      ],
+      "chapter": "converts",
+      "title": "Rithvik chooses IIM Tiruchirappalli",
+      "text": "Rithvik locks in IIM Trichy for a two-year MBA with an HR focus.",
+      "moves": {},
+      "tags": [
+        {
+          "who": "rithvik",
+          "label": "IIM Tiruchirappalli"
+        }
+      ],
+      "media": [],
+      "verify": "Exact date of the IIM Trichy admit is not in the chat."
+    },
+    {
+      "id": "signoff",
+      "date": "2025-04-15",
+      "chapter": "converts",
+      "title": "Roshan signs off from work",
+      "text": "Last day at the desk. The classroom is next.",
+      "moves": {},
+      "tags": [],
+      "media": []
+    },
+    {
+      "id": "glim-start",
+      "date": "2025-05-05",
+      "chapter": "bschool",
+      "title": "Great Lakes begins",
+      "text": "Naveen and Roshan start the one-year PGPM at Great Lakes, Chennai, and the day-one reviews reach the group straight away.",
+      "moves": {
+        "naveen": "chennai",
+        "roshan": "chennai"
+      },
+      "tags": [
+        {
+          "who": "naveen",
+          "label": "GLIM Chennai"
+        },
+        {
+          "who": "roshan",
+          "label": "GLIM Chennai"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "irma-start",
+      "date": "2025-06-21",
+      "precision": "month",
+      "chapter": "bschool",
+      "title": "Rishi reaches Anand",
+      "text": "IRMA’s campus in Gujarat becomes home for the next two years.",
+      "moves": {
+        "rishi": "anand"
+      },
+      "tags": [
+        {
+          "who": "rishi",
+          "label": "IRMA, Anand"
+        }
+      ],
+      "media": [],
+      "verify": "Approximate month, inferred from the chat."
+    },
+    {
+      "id": "iimt-start",
+      "date": "2025-06-26",
+      "chapter": "bschool",
+      "title": "Rithvik leaves for IIM Trichy",
+      "text": "Bags packed, fingers crossed, Tiruchirappalli bound.",
+      "quote": {
+        "who": "Rithvik",
+        "text": "Bois, IIM Trichy ku kelambiten 🤞"
+      },
+      "moves": {
+        "rithvik": "trichy"
+      },
+      "tags": [
+        {
+          "who": "rithvik",
+          "label": "IIM Tiruchirappalli"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "sibm-start",
+      "date": "2025-06-27",
+      "chapter": "bschool",
+      "title": "Shailesh lands in Pune",
+      "text": "Straight to the hostel, with the onboarding already done online.",
+      "quote": {
+        "who": "Shailesh",
+        "text": "Nalla iruku campus."
+      },
+      "moves": {
+        "shailesh": "pune"
+      },
+      "tags": [
+        {
+          "who": "shailesh",
+          "label": "SIBM Pune"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "castrol-sip",
+      "date": "2025-09-03",
+      "chapter": "summers",
+      "title": "Shailesh gets his summer internship",
+      "text": "A Global Supply Chain internship with Castrol. It would later turn into something bigger.",
+      "moves": {},
+      "tags": [
+        {
+          "who": "shailesh",
+          "label": "Castrol (SIP)"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "roshan-offer",
+      "date": "2025-10-07",
+      "chapter": "summers",
+      "title": "Roshan’s final placement: Accenture",
+      "text": "Placed in Accenture’s Intelligent Operations Centre, the first final offer of the group.",
+      "quote": {
+        "who": "Naveen",
+        "text": "Roshan is back to Accenture guysss"
+      },
+      "moves": {},
+      "tags": [
+        {
+          "who": "roshan",
+          "label": "Accenture"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "naveen-offer",
+      "date": "2025-10-13",
+      "chapter": "summers",
+      "title": "Naveen’s final placement: Deloitte",
+      "text": "Deloitte Consultant. Naveen is placed.",
+      "moves": {},
+      "tags": [
+        {
+          "who": "naveen",
+          "label": "Deloitte"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "sedemac",
+      "date": "2025-10-29",
+      "chapter": "summers",
+      "title": "Rithvik’s SIP: SEDEMAC, Pune",
+      "text": "A summer internship in Pune is locked in for IIM Trichy’s HR candidate.",
+      "quote": {
+        "who": "Rithvik",
+        "text": "SIP place aagiten 😄"
+      },
+      "moves": {
+        "rithvik": "pune"
+      },
+      "tags": [
+        {
+          "who": "rithvik",
+          "label": "SEDEMAC (SIP)"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "ncel",
+      "date": "2025-12-03",
+      "chapter": "summers",
+      "title": "Rishi’s SIP: National Cooperative Exports",
+      "text": "IRMA’s SIP season lands Rishi at the National Cooperative Exports Limited.",
+      "moves": {},
+      "tags": [
+        {
+          "who": "rishi",
+          "label": "NCEL (SIP)"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "roshan-start",
+      "date": "2026-06-12",
+      "precision": "month",
+      "chapter": "placed",
+      "title": "Roshan starts in Bengaluru",
+      "text": "The one-year PGPM is done. Roshan moves to Bengaluru with Accenture.",
+      "moves": {
+        "roshan": "bangalore"
+      },
+      "tags": [
+        {
+          "who": "roshan",
+          "label": "Accenture"
+        }
+      ],
+      "media": [],
+      "verify": "Approximate month, inferred from the chat."
+    },
+    {
+      "id": "naveen-start",
+      "date": "2026-07-13",
+      "precision": "month",
+      "chapter": "placed",
+      "title": "Naveen starts in Hyderabad",
+      "text": "Deloitte, Hyderabad. The classroom years are done.",
+      "moves": {
+        "naveen": "hyderabad"
+      },
+      "tags": [
+        {
+          "who": "naveen",
+          "label": "Deloitte"
+        }
+      ],
+      "media": [],
+      "verify": "Approximate month, inferred from the chat."
+    },
+    {
+      "id": "castrol-ppo",
+      "date": "2026-08-14",
+      "chapter": "placed",
+      "title": "Shailesh’s internship turns into a final placement",
+      "text": "The Castrol internship converts into a full offer. Next stop: Kolkata.",
+      "quote": {
+        "who": "Shailesh",
+        "text": "PPO 😁"
+      },
+      "moves": {
+        "shailesh": "kolkata"
+      },
+      "tags": [
+        {
+          "who": "shailesh",
+          "label": "Castrol"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "tata",
+      "date": "2026-10-26",
+      "chapter": "placed",
+      "title": "Rithvik joins Tata AIG",
+      "text": "Final placement done. Mumbai is next.",
+      "quote": {
+        "who": "Rithvik",
+        "text": "TATA AIG 🥳"
+      },
+      "moves": {
+        "rithvik": "mumbai"
+      },
+      "tags": [
+        {
+          "who": "rithvik",
+          "label": "Tata AIG"
+        }
+      ],
+      "media": []
+    },
+    {
+      "id": "amul",
+      "date": "2026-11-04",
+      "chapter": "placed",
+      "title": "Rishi joins Amul",
+      "text": "The last placement of the group, and a fitting one for an IRMA student.",
+      "quote": {
+        "who": "Rishi",
+        "text": "Amul ✅"
+      },
+      "moves": {
+        "rishi": "tamilnadu"
+      },
+      "tags": [
+        {
+          "who": "rishi",
+          "label": "Amul"
+        }
+      ],
+      "media": []
+    }
+  ]
+}

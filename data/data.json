@@ -391,6 +391,14 @@
         {
           "who": "Shailesh",
           "text": "Becoz we r repeaters 😅"
+        },
+        {
+          "who": "Rithvik",
+          "text": "indha maari nerathula veerargal laam solra vaartha enna??"
+        },
+        {
+          "who": "Rishi",
+          "text": "Nama veerargal lam illa white😷"
         }
       ]
     },
@@ -430,20 +438,6 @@
           "text": "All the best bois"
         }
       ]
-    },
-    {
-      "id": "fengal",
-      "date": "2024-11-30",
-      "chapter": "cat",
-      "title": "Cyclone Fengal",
-      "text": "Chennai goes dark in the middle of the post-exam wait. Group updates arrive on whatever battery was left.",
-      "quote": {
-        "who": "Shailesh",
-        "text": "Iniki no power, no internet, no food."
-      },
-      "moves": {},
-      "tags": [],
-      "media": []
     },
     {
       "id": "results",
@@ -564,10 +558,6 @@
         {
           "who": "Rishi",
           "text": "IRMA kidaichiruku"
-        },
-        {
-          "who": "Naveen",
-          "text": "IRMA kedaikave kedaikathu nu sonan"
         }
       ]
     },
@@ -970,15 +960,23 @@
       "date": "2026-11-05",
       "chapter": "next",
       "finale": true,
-      "title": "MBA Panrom is now MBA Pannitom",
+      "title": "MBA Panrom is now MBA Pantom",
       "text": "Five placements, five cities and one group that refuses to go quiet.",
-      "notice": "Group name changed to “MBA pannitom✅️”",
       "chat": [
+        {
+          "who": "Shailesh",
+          "text": "Grp name MBA Pantom nu mathira vendiyathu thaan 😂"
+        },
+        {
+          "who": "Rishi",
+          "text": "Inum degree certificate vaangala 😅"
+        },
         {
           "who": "Roshan",
           "text": "Ama change pannirlam 😅"
         }
       ],
+      "notice": "Group name changed to “MBA Pantom✅️”",
       "finaleMessage": [
         "Next trip",
         "enga polam?"

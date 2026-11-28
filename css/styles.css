@@ -215,6 +215,19 @@ a { color: inherit; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1rem 0 0; padding: 0; list-style: none; }
 .tag { display: inline-flex; align-items: center; gap: .4rem; font: 700 .76rem/1 var(--f-body); padding: .38rem .7rem; border-radius: 999px; color: #fff; background: var(--c, var(--ink)); }
 
+/* Group-chat bubbles and system notice */
+.chat { display: grid; gap: .35rem; margin: 1rem 0 0; justify-items: start; }
+.bubble { --c: var(--ink-soft); margin: 0; max-width: 92%; padding: .35rem .8rem .45rem; background: #fff; border-radius: 4px 14px 14px 14px; box-shadow: 0 1px 2px rgba(59,42,20,.18); font-size: .95rem; line-height: 1.4; }
+.bubble b { display: block; font: 700 .7rem/1.2 var(--f-body); letter-spacing: .06em; color: var(--c); }
+.notice { margin: 1rem auto 0; width: fit-content; max-width: 100%; padding: .45rem .9rem; background: #fdf1c7; border: 1px solid #ecd78a; border-radius: 8px; font-size: .85rem; text-align: center; color: #5b4a1e; }
+
+/* Finale on the map */
+.map-msg { font: 700 50px/1 var(--f-hand); fill: var(--accent); opacity: 0; transform-origin: 290px 315px; transform: scale(.7); transition: opacity .8s .5s, transform .8s .5s; paint-order: stroke; stroke: var(--paper-3); stroke-width: 7px; stroke-linejoin: round; }
+.is-finale .map-msg { opacity: 1; transform: scale(1); }
+.is-finale .place-label { opacity: 0 !important; }
+.is-finale .trail { opacity: .22; }
+.timeline .event:last-child { min-height: 80vh; }
+
 /* Photos / videos: polaroids that appear when media[] is filled in data.json */
 .media { display: flex; flex-wrap: wrap; gap: 1.2rem; margin: 1.4rem 0 0; }
 .polaroid {

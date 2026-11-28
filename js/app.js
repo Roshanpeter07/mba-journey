@@ -133,6 +133,11 @@
       el('div', { class: 'card__date' }, [el('time', { datetime: ev.date, text: dateText(ev) })]),
       el('h3', { class: 'card__title', text: ev.title }),
       el('p', { class: 'card__text', text: ev.text }),
+      ev.notice && el('p', { class: 'notice', text: ev.notice }),
+      ev.chat && ev.chat.length ? el('div', { class: 'chat', role: 'group', 'aria-label': 'From the group chat' }, ev.chat.map(line => {
+        const who = Object.values(mById).find(m => m.name === line.who);
+        return el('p', { class: 'bubble', style: who ? `--c:${who.color}` : null }, [el('b', { text: line.who }), document.createTextNode(line.text)]);
+      })) : null,
       ev.quote && el('blockquote', { class: 'quote', style: quoteMember ? `--c:${quoteMember.color}` : null }, [
         document.createTextNode(`“${ev.quote.text}”`),
         el('cite', { text: ev.quote.who })
@@ -150,7 +155,9 @@
     const media = m.type === 'video'
       ? el('video', { src: m.src, poster: m.poster, controls: true, preload: 'none', playsinline: true })
       : el('img', { src: m.src, alt: m.caption || 'Memory photo', loading: 'lazy', decoding: 'async' });
-    return el('figure', { class: 'polaroid' }, [media, m.caption && el('figcaption', { text: m.caption })]);
+    const fig = el('figure', { class: 'polaroid' }, [media, m.caption && el('figcaption', { text: m.caption })]);
+    media.addEventListener('error', () => fig.remove());   // a missing file never shows a broken image
+    return fig;
   }
 
   /* ---------- finale ---------- */
@@ -233,7 +240,51 @@
 
     let shown = Object.fromEntries(members.map(m => [m.id, null]));
 
-    function render(index) {
+    /* Finale: pins drift on random circles around a message in the middle of the map. */
+    const mapSvg = $('map');
+    const CX = 290, CY = 315;
+    const msg = svg('text', { class: 'map-msg', x: CX, 'text-anchor': 'middle' });
+    const finaleEvent = events.find(e => e.finaleMessage);
+    (finaleEvent ? finaleEvent.finaleMessage : []).forEach((line, i) => {
+      const t = svg('tspan', { x: CX, y: CY + (i ? 34 : -14) }); t.textContent = line; msg.append(t);
+    });
+    mapSvg.append(msg);
+    const seeds = members.map(() => ({
+      r: 170 + Math.random() * 60, speed: (0.35 + Math.random() * 0.5) * (Math.random() < 0.5 ? -1 : 1),
+      phase: Math.random() * Math.PI * 2, wob: Math.random() * Math.PI * 2
+    }));
+    const orbitPos = (i, t) => {
+      const s = seeds[i], a = s.phase + t * s.speed, r = s.r + Math.sin(t * 0.9 + s.wob) * 14;
+      return [CX + Math.cos(a) * r, CY + Math.sin(a) * r * 0.92];
+    };
+    const place_ = (m, x, y) => { pins[m.id].style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`; };
+    let orbiting = false, raf = 0, timer = 0;
+
+    function startOrbit() {
+      if (orbiting) return;
+      orbiting = true; mapSvg.classList.add('is-finale');
+      members.forEach((m, i) => { const [x, y] = orbitPos(i, 0); place_(m, x, y); });
+      if (REDUCED) return;
+      timer = setTimeout(() => {
+        if (!orbiting) return;
+        members.forEach(m => { pins[m.id].style.transition = 'none'; });
+        const t0 = performance.now();
+        const loop = now => {
+          members.forEach((m, i) => { const [x, y] = orbitPos(i, (now - t0) / 1000); place_(m, x, y); });
+          raf = requestAnimationFrame(loop);
+        };
+        raf = requestAnimationFrame(loop);
+      }, 1300);
+    }
+    function stopOrbit() {
+      if (!orbiting) return;
+      orbiting = false; clearTimeout(timer); cancelAnimationFrame(raf);
+      mapSvg.classList.remove('is-finale');
+      members.forEach(m => { pins[m.id].style.transition = ''; });
+    }
+
+    function render(index, finale) {
+      finale ? startOrbit() : stopOrbit();
       const where = Object.fromEntries(members.map(m => [m.id, m.hometown]));
       timelineMoves.forEach(mv => { if (mv.idx <= index) where[mv.id] = mv.to; });
 
@@ -241,7 +292,7 @@
       members.forEach(m => {
         const [x, y] = pos(m.id, where[m.id]);
         const pin = pins[m.id];
-        pin.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+        if (!finale) pin.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
         if (shown[m.id] !== null && shown[m.id] !== where[m.id] && !REDUCED) {
           pin.classList.remove('is-moving'); void pin.getBoundingClientRect(); pin.classList.add('is-moving');
         }
@@ -266,7 +317,7 @@
     const setIndex = idx => {
       if (idx === current) return;
       current = idx;
-      map.render(idx);
+      map.render(idx, idx >= 0 && !!events[idx].finale);
       document.querySelectorAll('.event').forEach(n => n.classList.toggle('is-active', Number(n.dataset.index) === idx));
       if (idx < 0) {
         stamp.querySelector('.stamp__big').textContent = '2017';

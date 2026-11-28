@@ -96,7 +96,8 @@
         "specialisation": "General MBA"
       },
       "internship": {
-        "org": "National Cooperative Exports Limited"
+        "org": "National Cooperative Exports Limited",
+        "place": "delhi"
       },
       "work": {
         "org": "Amul",
@@ -194,6 +195,14 @@
       "dy": 6,
       "anchor": "end",
       "approx": true
+    },
+    "delhi": {
+      "name": "New Delhi",
+      "lat": 28.61,
+      "lon": 77.21,
+      "dx": 12,
+      "dy": 4,
+      "anchor": "start"
     }
   },
   "chapters": [
@@ -245,6 +254,13 @@
       "title": "Placed",
       "period": "2026",
       "note": "New cities, new desks."
+    },
+    {
+      "id": "next",
+      "no": "08",
+      "title": "MBA Pannitom",
+      "period": "Nov 2026",
+      "note": "Placements done. Degrees pending. Plans never end."
     }
   ],
   "events": [
@@ -281,14 +297,34 @@
       "date": "2024-09-17",
       "chapter": "prep",
       "title": "The group is born",
-      "text": "Naveen creates “CAT clear panrom” and the very first question is about SP Jain applications. The prep season officially starts.",
-      "quote": {
-        "who": "Naveen",
-        "text": "Nanbargale… SP Jain apply panniteengala?"
+      "text": "Naveen creates “CAT clear panrom” and the very first question is about SP Jain applications. Everyone is back in their hometowns, prepping from home.",
+      "moves": {
+        "naveen": "chidambaram",
+        "roshan": "trichy",
+        "shailesh": "chennai",
+        "rithvik": "chennai",
+        "rishi": "tirunelveli"
       },
-      "moves": {},
       "tags": [],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Rishi",
+          "text": "SP jain form fill pana time edukum mapla"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Last yr enaku, Rishi ku call vanthu ethum panna mudila🥲"
+        },
+        {
+          "who": "Naveen",
+          "text": "Ama 😬😬 niyabagam iruku!! Paathukalam this time again varum"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Ellame deja vu maari iruku😂😂"
+        }
+      ]
     },
     {
       "id": "calls",
@@ -323,7 +359,25 @@
           "label": "CAT 2024"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Rithvik",
+          "text": "RC was easy maari irundhuchu"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Enga varc moderate"
+        },
+        {
+          "who": "Rithvik",
+          "text": "Quants confident ah ponen"
+        },
+        {
+          "who": "Rithvik",
+          "text": "Ana soothadi"
+        }
+      ]
     },
     {
       "id": "fengal",
@@ -347,7 +401,21 @@
       "text": "CAT results are out. The scorecards stay private; the group chat was anything but.",
       "moves": {},
       "tags": [],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Shailesh",
+          "text": "Cat results also vanthirchu pola"
+        },
+        {
+          "who": "Shailesh",
+          "text": "One day laye ivolo stress panrangale"
+        },
+        {
+          "who": "Naveen",
+          "text": "Results are out"
+        }
+      ]
     },
     {
       "id": "glim-roshan",
@@ -370,10 +438,6 @@
       "chapter": "converts",
       "title": "SIBM Pune for Shailesh, and a new group name",
       "text": "Shailesh converts SIBM Pune, and renames the group from “CAT clear panrom” to “MBA panrom”.",
-      "quote": {
-        "who": "Shailesh",
-        "text": "SIBM Pune also converted 🔥😁"
-      },
       "moves": {},
       "tags": [
         {
@@ -381,7 +445,25 @@
           "label": "SIBM Pune"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Roshan",
+          "text": "Indha call ku wait panniya, grp name change panna😂"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Illa illa 😂😂"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Guys SIBM Pune also converted 🔥😁"
+        },
+        {
+          "who": "Naveen",
+          "text": "Mass Bannee🔥🔥🔥"
+        }
+      ]
     },
     {
       "id": "glim-naveen",
@@ -389,10 +471,6 @@
       "chapter": "converts",
       "title": "Naveen joins the GLIM Chennai gang",
       "text": "Great Lakes Chennai, one-year PGPM, confirmed. Roshan and Naveen will be classmates after all.",
-      "quote": {
-        "who": "Naveen",
-        "text": "Chennai converted."
-      },
       "moves": {},
       "tags": [
         {
@@ -400,7 +478,21 @@
           "label": "Great Lakes, Chennai"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Naveen",
+          "text": "Vaa mapla class mates aagidalam"
+        },
+        {
+          "who": "Naveen",
+          "text": "Chennai converted"
+        },
+        {
+          "who": "Roshan",
+          "text": "Ellarum vanga onna clg povom 🕺🕺🕺"
+        }
+      ]
     },
     {
       "id": "irma",
@@ -408,10 +500,6 @@
       "chapter": "converts",
       "title": "Rishi picks IRMA",
       "text": "Rishi gets IRMA, Anand, the home of rural management, and makes it his choice.",
-      "quote": {
-        "who": "Rishi",
-        "text": "IRMA kidaichiruku."
-      },
       "moves": {},
       "tags": [
         {
@@ -419,7 +507,17 @@
           "label": "IRMA, Anand"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Rishi",
+          "text": "IRMA kidaichiruku"
+        },
+        {
+          "who": "Naveen",
+          "text": "IRMA kedaikave kedaikathu nu sonan"
+        }
+      ]
     },
     {
       "id": "iimt",
@@ -472,7 +570,13 @@
           "label": "GLIM Chennai"
         }
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/photos/glim-day1-naveen-roshan.jpg",
+          "caption": "Naveen & Roshan, day one at Great Lakes"
+        }
+      ]
     },
     {
       "id": "irma-start",
@@ -490,7 +594,13 @@
           "label": "IRMA, Anand"
         }
       ],
-      "media": [],
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/photos/irma-day1-rishi.jpg",
+          "caption": "Rishi, first day at IRMA"
+        }
+      ],
       "verify": "Approximate month, inferred from the chat."
     },
     {
@@ -499,10 +609,6 @@
       "chapter": "bschool",
       "title": "Rithvik leaves for IIM Trichy",
       "text": "Bags packed, fingers crossed, Tiruchirappalli bound.",
-      "quote": {
-        "who": "Rithvik",
-        "text": "Bois, IIM Trichy ku kelambiten 🤞"
-      },
       "moves": {
         "rithvik": "trichy"
       },
@@ -512,7 +618,23 @@
           "label": "IIM Tiruchirappalli"
         }
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/photos/iimt-day1-rithvik.jpg",
+          "caption": "Rithvik, first day at IIM Trichy"
+        }
+      ],
+      "chat": [
+        {
+          "who": "Rithvik",
+          "text": "Bois IIM Trichy ku kelambiten🤞"
+        },
+        {
+          "who": "Roshan",
+          "text": "IIM Trichy ini Rithvik kaila 😎"
+        }
+      ]
     },
     {
       "id": "sibm-start",
@@ -520,10 +642,6 @@
       "chapter": "bschool",
       "title": "Shailesh lands in Pune",
       "text": "Straight to the hostel, with the onboarding already done online.",
-      "quote": {
-        "who": "Shailesh",
-        "text": "Nalla iruku campus."
-      },
       "moves": {
         "shailesh": "pune"
       },
@@ -533,7 +651,23 @@
           "label": "SIBM Pune"
         }
       ],
-      "media": []
+      "media": [
+        {
+          "type": "image",
+          "src": "assets/photos/sibm-day1-shailesh.jpg",
+          "caption": "Shailesh, first day at SIBM Pune"
+        }
+      ],
+      "chat": [
+        {
+          "who": "Shailesh",
+          "text": "Nan laam direct hostel ponen, no process on campus, ellam already online la mudichitanga"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Nalla iruku campus"
+        }
+      ]
     },
     {
       "id": "castrol-sip",
@@ -556,10 +690,6 @@
       "chapter": "summers",
       "title": "Roshan’s final placement: Accenture",
       "text": "Placed in Accenture’s Intelligent Operations Centre, the first final offer of the group.",
-      "quote": {
-        "who": "Naveen",
-        "text": "Roshan is back to Accenture guysss"
-      },
       "moves": {},
       "tags": [
         {
@@ -567,7 +697,25 @@
           "label": "Accenture"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Naveen",
+          "text": "Roshan is back to Accenture guysss"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Full form enna?😅"
+        },
+        {
+          "who": "Naveen",
+          "text": "Accenture Intelligent Operations Centre"
+        },
+        {
+          "who": "Rithvik",
+          "text": "Congratsss da🎉"
+        }
+      ]
     },
     {
       "id": "naveen-offer",
@@ -590,10 +738,6 @@
       "chapter": "summers",
       "title": "Rithvik’s SIP: SEDEMAC, Pune",
       "text": "A summer internship in Pune is locked in for IIM Trichy’s HR candidate.",
-      "quote": {
-        "who": "Rithvik",
-        "text": "SIP place aagiten 😄"
-      },
       "moves": {
         "rithvik": "pune"
       },
@@ -603,15 +747,35 @@
           "label": "SEDEMAC (SIP)"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Rithvik",
+          "text": "SIP place aagiten😄"
+        },
+        {
+          "who": "Rithvik",
+          "text": "Sedemac"
+        },
+        {
+          "who": "Roshan",
+          "text": "Pune va?"
+        },
+        {
+          "who": "Rithvik",
+          "text": "Ama Pune"
+        }
+      ]
     },
     {
       "id": "ncel",
       "date": "2025-12-03",
       "chapter": "summers",
       "title": "Rishi’s SIP: National Cooperative Exports",
-      "text": "IRMA’s SIP season lands Rishi at the National Cooperative Exports Limited.",
-      "moves": {},
+      "text": "IRMA’s SIP season takes Rishi to Delhi for National Cooperative Exports Limited.",
+      "moves": {
+        "rishi": "delhi"
+      },
       "tags": [
         {
           "who": "rishi",
@@ -664,10 +828,6 @@
       "chapter": "placed",
       "title": "Shailesh’s internship turns into a final placement",
       "text": "The Castrol internship converts into a full offer. Next stop: Kolkata.",
-      "quote": {
-        "who": "Shailesh",
-        "text": "PPO 😁"
-      },
       "moves": {
         "shailesh": "kolkata"
       },
@@ -677,7 +837,25 @@
           "label": "Castrol"
         }
       ],
-      "media": []
+      "media": [],
+      "chat": [
+        {
+          "who": "Naveen",
+          "text": "Kalynama illa PPO kedaichiducha"
+        },
+        {
+          "who": "Shailesh",
+          "text": "The later one😅"
+        },
+        {
+          "who": "Shailesh",
+          "text": "PPO 😁"
+        },
+        {
+          "who": "Roshan",
+          "text": "Super da banne. Congrats 🕺🕺🥳🥳"
+        }
+      ]
     },
     {
       "id": "tata",
@@ -706,10 +884,6 @@
       "chapter": "placed",
       "title": "Rishi joins Amul",
       "text": "The last placement of the group, and a fitting one for an IRMA student.",
-      "quote": {
-        "who": "Rishi",
-        "text": "Amul ✅"
-      },
       "moves": {
         "rishi": "tamilnadu"
       },
@@ -719,6 +893,46 @@
           "label": "Amul"
         }
       ],
+      "media": [],
+      "chat": [
+        {
+          "who": "Rishi",
+          "text": "Amul ✅"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Enga location?"
+        },
+        {
+          "who": "Rishi",
+          "text": "Most ah TN thaan"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Grp name MBA Pantom nu mathira vendiyathu thaan 😂"
+        }
+      ]
+    },
+    {
+      "id": "rename",
+      "date": "2026-11-05",
+      "chapter": "next",
+      "finale": true,
+      "title": "MBA Panrom is now MBA Pannitom",
+      "text": "Five placements, five cities and one group that refuses to go quiet.",
+      "notice": "Group name changed to “MBA pannitom✅️”",
+      "chat": [
+        {
+          "who": "Roshan",
+          "text": "Ama change pannirlam 😅"
+        }
+      ],
+      "finaleMessage": [
+        "Next trip",
+        "enga polam?"
+      ],
+      "moves": {},
+      "tags": [],
       "media": []
     }
   ]

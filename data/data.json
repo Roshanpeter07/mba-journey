@@ -962,13 +962,21 @@
       "finale": true,
       "title": "MBA Panrom is now MBA Pannitom",
       "text": "Five placements, five cities and one group that refuses to go quiet.",
-      "notice": "Group name changed to “MBA pannitom✅️”",
       "chat": [
+        {
+          "who": "Shailesh",
+          "text": "Grp name MBA Pantom nu mathira vendiyathu thaan 😂"
+        },
+        {
+          "who": "Rishi",
+          "text": "Inum degree certificate vaangala 😅"
+        },
         {
           "who": "Roshan",
           "text": "Ama change pannirlam 😅"
         }
       ],
+      "notice": "Group name changed to “MBA Pantom✅️”",
       "finaleMessage": [
         "Next trip",
         "enga polam?"

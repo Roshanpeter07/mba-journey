@@ -766,6 +766,16 @@
       "title": "Naveen’s final placement: Deloitte",
       "text": "Deloitte Consultant. Naveen is placed.",
       "moves": {},
+      "chat": [
+        {
+          "who": "Roshan",
+          "text": "Naveen Krishna - Deloitte Consultant 🫡"
+        },
+        {
+          "who": "Shailesh",
+          "text": "Poodu masss"
+        }
+      ]
       "tags": [
         {
           "who": "naveen",
